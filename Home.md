@@ -15,7 +15,7 @@ Zum Beispiel sieht ein Razor-Syntaxblock so aus:
 razor
 Kopieren
 Bearbeiten
-"<h1>"Hallo, @name!"</h1>"
+<h1>"Hallo, @name!"<h1>
 Hier wird der @name-Teil mit einem C#-Wert ersetzt, der zur Laufzeit verarbeitet wird. Razor wird sowohl in Blazor als auch in ASP.NET MVC/WebPages verwendet.
 
 ## 3. WebAssembly (Wasm)
